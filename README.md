@@ -6,7 +6,7 @@
 
 Pasangan resmi aplikasi **BerbagiFile Android**.
 
-<a href="https://github.com/USERNAME/REPO/releases/latest/download/BerbagiFile-Windows.zip">
+<a href="https://apps.loji.my.id/fileshare/s.php?c=bBcbuk">
   <img src="https://img.shields.io/badge/Download-BerbagiFile%20Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download BerbagiFile Windows" height="48">
 </a>
 
@@ -67,7 +67,7 @@ Pasangan resmi aplikasi **BerbagiFile Android**.
 Klik tombol di bawah untuk langsung mengunduh paket Windows (`.zip`):
 
 <p align="center">
-  <a href="https://github.com/USERNAME/REPO/releases/latest/download/BerbagiFile-Windows.zip">
+  <a href="https://apps.loji.my.id/fileshare/s.php?c=bBcbuk">
     <img src="https://img.shields.io/badge/Download-BerbagiFile%20Windows%20(.zip)-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download BerbagiFile Windows" height="56">
   </a>
 </p>
